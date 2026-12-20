@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al's Sudoku — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Al's Sudoku for iPhone, iPad and Mac. Al's Sudoku collects no personal data, has no accounts, ads, analytics or tracking, and syncs only through your own iCloud account.">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --ink:#14201b; --muted:#5b6b64; --line:#dfe6e2; --paper:#f6f8f6; --card:#ffffff;
+  --emerald-900:#081c15; --emerald-800:#0d2a21; --emerald-700:#14503a; --emerald-500:#2e8a66;
+  --gold:#e9c46a; --gold-deep:#b8902f;
+  --radius:18px; --shadow:0 10px 30px rgba(8,28,21,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--emerald-700);text-underline-offset:3px}
+a:hover{color:var(--emerald-500)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:21px}
+p{margin:0 0 1em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(8,28,21,.92);backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid rgba(233,196,106,.18)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.brand img{width:30px;height:30px;border-radius:7px}
+.bar nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.bar nav a{color:#cfe0d8;text-decoration:none;font-size:14.5px;padding:7px 12px;border-radius:999px}
+.bar nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.bar nav a.on{color:var(--emerald-900);background:var(--gold)}
+
+/* rainbow title, like the app's */
+.rainbow{background:linear-gradient(90deg,#ff5a5f,#ff9f43,#ffd84a,#4cd964,#4aa3ff,#b57bff,#ff5a5f);
+  background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-fill-color:transparent;animation:drift 14s linear infinite}
+@keyframes drift{to{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){.rainbow{animation:none}html{scroll-behavior:auto}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#eaf3ee;
+  background:radial-gradient(1200px 520px at 85% -10%,rgba(46,138,102,.55),transparent 60%),
+             radial-gradient(900px 500px at -10% 110%,rgba(233,196,106,.16),transparent 55%),
+             linear-gradient(160deg,var(--emerald-900),var(--emerald-800) 55%,#0f3a2c)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:linear-gradient(180deg,#000 30%,transparent)}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:80px}
+.hero .icon{width:96px;height:96px;border-radius:22.37%;box-shadow:0 14px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.12);margin-bottom:22px}
+.hero h1{font-size:clamp(54px,9vw,104px);margin:0 0 10px;font-weight:800}
+.hero .tag{font-size:clamp(20px,2.6vw,28px);color:#fff;font-weight:600;letter-spacing:-.01em;margin-bottom:14px}
+.hero .lede{font-size:18.5px;color:#bcd2c8;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:650;font-size:16px;text-decoration:none}
+.btn.gold{background:var(--gold);color:var(--emerald-900)}
+.btn.gold:hover{background:#f1d287;color:var(--emerald-900)}
+.btn.ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08);color:#fff}
+.soon{display:inline-block;margin-top:18px;font-size:14px;color:#9fbbae;letter-spacing:.04em;text-transform:uppercase}
+
+/* phones */
+.phone{background:#0a0f0d;border-radius:46px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 2px #29332f;
+  position:relative;max-width:300px}
+.phone img{display:block;width:100%;height:auto;border-radius:36px}
+.phone:before{content:"";position:absolute;top:2.4%;left:50%;transform:translateX(-50%);width:30%;aspect-ratio:3.5/1;border-radius:999px;background:#050806;z-index:2}
+.pad{background:#0a0f0d;border-radius:34px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #29332f;max-width:420px}
+.pad img{display:block;width:100%;height:auto;border-radius:20px}
+.shot.padshot{max-width:420px}
+.subhead{text-align:center;margin:30px 0 -6px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.hero-phones{position:relative;height:620px}
+.hero-phones .phone{position:absolute;width:270px}
+.hero-phones .p1{right:80px;top:0;transform:rotate(3deg);z-index:2}
+.hero-phones .p2{right:-10px;top:80px;transform:rotate(9deg);width:240px;opacity:.96}
+
+/* sections */
+section{padding:84px 0}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:12px}
+.lead{font-size:19px;color:var(--muted);max-width:720px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dark{background:linear-gradient(160deg,var(--emerald-900),var(--emerald-800));color:#e6f0eb}
+.dark .lead{color:#b4cbc0}.dark h2,.dark h3{color:#fff}
+
+.stats{background:var(--emerald-900);color:#fff;border-top:1px solid rgba(233,196,106,.2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding-top:30px;padding-bottom:30px}
+.stat{text-align:center;padding:6px 8px}
+.stat b{display:block;font-size:clamp(30px,4vw,44px);font-weight:800;color:var(--gold);letter-spacing:-.02em;line-height:1.1}
+.stat span{font-size:14px;color:#aac3b8;text-transform:uppercase;letter-spacing:.08em}
+
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);margin:0}
+.ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:16px;
+  background:linear-gradient(145deg,var(--emerald-700),var(--emerald-800));color:var(--gold)}
+.ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.rung{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px}
+.rung b{display:block;color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.rung strong{display:block;color:#fff;font-size:20px;margin-bottom:6px}
+.rung p{margin:0;font-size:15px;color:#b4cbc0}
+
+.shots{display:flex;gap:30px;overflow:visible;padding:20px 70px 90px;margin:0 -70px -56px;scroll-snap-type:x mandatory;justify-content:center;flex-wrap:wrap}
+.shot{scroll-snap-align:center;text-align:center}
+.shot .phone{max-width:250px}
+.shot figcaption{margin-top:16px;font-weight:600;color:var(--ink)}
+.shot figcaption small{display:block;color:var(--muted);font-weight:400}
+figure{margin:0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#eef3f0;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14.5px;color:var(--ink)}
+.lvl{align-self:start}
+.lvl h3{display:flex;align-items:baseline;gap:10px}
+.lvl h3 small{font-size:14px;color:var(--muted);font-weight:500}
+
+.themes{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.theme{border-radius:16px;padding:10px;border:1px solid rgba(0,0,0,.08);box-shadow:var(--shadow);text-align:center}
+.theme .tile{border-radius:10px;height:62px;display:grid;place-items:center;font-weight:800;font-size:26px;position:relative}
+.theme .tile i{position:absolute;right:8px;bottom:7px;width:12px;height:12px;border-radius:50%}
+.theme span{display:block;margin-top:9px;font-size:13.5px;font-weight:650}
+
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 8px}
+.pill{border:1px solid rgba(233,196,106,.45);color:var(--gold);padding:8px 18px;border-radius:999px;font-weight:650;font-size:15px}
+
+.checks{list-style:none;padding:0;margin:0}
+.checks li{position:relative;padding:8px 0 8px 34px;color:var(--ink)}
+.checks li:before{content:"";position:absolute;left:0;top:13px;width:20px;height:20px;border-radius:50%;
+  background:var(--emerald-700) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23e9c46a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.dark .checks li{color:#dbe9e2}
+
+/* document pages */
+.page-hero{background:linear-gradient(160deg,var(--emerald-900),var(--emerald-800));color:#e6f0eb;padding:64px 0 56px}
+.page-hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 10px;color:#fff}
+.page-hero p{color:#b4cbc0;font-size:19px;max-width:680px;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.meta span{font-size:13.5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:5px 13px;border-radius:999px;color:#d6e6de}
+.doc{padding:48px 0 80px}
+.doc .card{margin-bottom:22px}
+.doc h2{font-size:27px;margin-top:6px}
+.doc h3{font-size:19px;margin-top:22px}
+.doc ul{padding-left:22px;margin:0 0 1em}.doc li{margin:.35em 0}
+.toc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 28px;margin-bottom:26px}
+.toc b{display:block;margin-bottom:8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:36px}.toc li{margin:.25em 0}
+.callout{border-left:4px solid var(--gold);background:#fffaf0;border-radius:12px;padding:18px 22px;margin:18px 0}
+.callout.green{border-color:var(--emerald-500);background:#f0f8f4}
+table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:16px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:#f1f5f3}
+details{border:1px solid var(--line);border-radius:14px;background:#fff;margin:10px 0;padding:0 20px}
+details[open]{box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:650;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--gold-deep)}
+details[open] summary:after{content:"–"}
+details .ans{padding:0 0 16px;color:var(--ink)}
+.todo{background:#fff2a8;padding:1px 6px;border-radius:5px;font-weight:650;color:#6b4e00}
+code{background:#eef3f0;padding:2px 7px;border-radius:6px;font-size:.92em}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:26px}
+.contact .card{margin:0;text-align:center}
+.contact .ico{margin:0 auto 14px}
+
+footer{background:var(--emerald-900);color:#9db8ab;padding:44px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:#cfe0d8}
+footer small{display:block;max-width:560px;margin-top:10px;color:#7f9a8d;line-height:1.5}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;padding-top:48px;padding-bottom:40px}
+  .hero-phones{height:auto;display:flex;justify-content:center;gap:16px}
+  .hero-phones .phone{position:relative;right:auto!important;top:auto!important;transform:none!important;width:46%}
+  .stats .wrap{grid-template-columns:repeat(3,1fr)}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}.ladder{grid-template-columns:repeat(2,1fr)}
+  .themes{grid-template-columns:repeat(3,1fr)}.contact{grid-template-columns:1fr}.toc ol{columns:1}
+}
+@media (max-width:560px){
+  .g2,.g3,.g4,.ladder{grid-template-columns:1fr}.stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .themes{grid-template-columns:repeat(2,1fr)}.bar nav a{padding:6px 9px;font-size:13.5px}
+  section{padding:60px 0}.card{padding:22px}
+}
+@media (max-width:700px){.bar nav a.sec{display:none}.bar .wrap{height:56px}}
+@media print{.bar,.cta{display:none}body{background:#fff}.card{box-shadow:none}}
+
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="sudoku.html"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAABAKADAAQAAAABAAABAAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgBAAEAAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAQEBAQEBAgEBAgMCAgIDBAMDAwMEBgQEBAQEBgcGBgYGBgYHBwcHBwcHBwgICAgICAkJCQkJCwsLCwsLCwsLC//bAEMBAgICAwMDBQMDBQsIBggLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLC//dAAQAEP/aAAwDAQACEQMRAD8A/LeiiivYP4HCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAP/9D8t6KKK9g/gcKKK09G0bVPEOrW2haJbyXV5eSpBBDEpZ5JJCFVVA5JYkADuaBxi5Oy3MyvevA/7LH7SvxL05dZ+H/gDxDrFm4ys9pp08kTD2cJtP4Gv6sv+Cen/BI/4Wfs5+G9P+Jn7QWl23ib4g3KLOLa6VZ7LSSeQiRnKSTL/FIwIB4QDG4/tKLi88tYkk2Ig2qq8KAOwArF1ex+15B4PVsRQjWzKs6bevKldr/E3on5Wfrc/wA+M/sF/tqDk/CrxT/4K5//AIinn9gf9tgLu/4VV4px/wBguf8A+Ir/AEGfOux1lY/jSma8HSVvzpe1Z9D/AMQXy/8A6Cp/dE/z4h+wV+2uTgfCrxT/AOCuf/4ij/hgr9tfOP8AhVPir/wV3H/xFf6DYnvOglb86Xzr0/8ALZvzo9qxf8QXy/8A6Cp/dE/z4z+wV+2uOT8KfFP/AIK5/wD4inD9gj9tcnH/AAqnxV/4K5//AIiv9BxZb0/8tW/OsnxFcajD4e1CSCd1dbWYqwPIIQ81UZuTS7il4MZelf61P7on+fyP2Cf21W+58KvFJ/7hc/8A8RS/8MD/ALa+3d/wqrxT/wCCuf8A+Ir+4P8AY61bV9U/Zl8I6hqF1LPPNayM8kjFmY+dIMknrX0q0t2OkrfnXTj6UsLiquGbu4SlG/ezav8AgZYXwey+tRhW+szXMk9o9Vc/z5D+wV+2uoyfhT4q/wDBXP8A/EUp/YJ/bXAz/wAKp8U/+Cuf/wCIr/QZ869P/LVvzpfNvRg+c30zXJ7Vm3/EFsv/AOgqf3RP8+c/sDftsgZPwp8U4/7Bc/8A8RSD9gf9tk9PhR4p/wDBXP8A/EV/oNGW9ByZm/OgTXgGPNb86Pasf/EGMv8A+gqf3RP8+YfsDftskZHwp8U/+Cyf/wCIpv8AwwT+2r3+FXike/8AZc+P/QK/0GxPe5/1rfnXzX+2Nq2s6V+zD4x1LTbuWCeKzQpJGxVlPmxjgjkV14CjLFYqlhk7Ocoxv25mlf8AE58V4PZfRoTrPEzfKm9o9Ffsfw7n9gr9tcY/4tT4p56f8Suf/wCIo/4YK/bXyR/wqnxTx/1C5/8A4iv9AXw7c3r+H9PdpmJNrCSSepKCtgzXmeJW/Ouac3GTibR8GcA0n9an90T/AD4/+GCf21sZ/wCFVeKf/BXP/wDEUf8ADBP7a/8A0SnxT/4K5/8A4iv9Bhp77tK350Ga9A/1rfnU+1Y/+IL5f/0FT+6J/nzH9gr9tYYz8KvFPP8A1C5//iKkX9gb9thjx8KfFPp/yC5//ia/0E/PvQOZW/On/aL8dJW/Oj2rD/iC+X/9BU/uif50nj39mH9o74W2Lap8R/Amv6Jap96e806eKIfV2QKPxNeF1/pnNc3TRtbTt5sTgh0kG5WB6gg9QfSvxO/4KF/8EhvhZ8fvDWo/E/8AZu0q38M+PLZGnNhaqIbHVSMkoYxhIpz/AAOuFY8OOdwaq9z53P8Awfr4ejKvltb2jWri1aT9GtG/Ky8rvQ/jiorR1fSdS0HVLjRNZgktbu0keGeGVSrxyISrKynkFSCCD0NZ1bH4tKLi7PcKKKKBH//R/LeiiivYP4HCv2v/AOCGHwJ0r4nftZy/EfxDAs9r4F099RhVxlftsrCKA/VMu49GUGvxQr+mX/g3nRft3xOlUDd9n0tc98b56ip8J9t4d4SniOIMLCorpNy+cU5L8Uj+mmIMzGR+S3NS+X81EeABipeT0rmP68I9oUcivPfH/wAXPhF8KY0l+KnivRvDCyDKHVtQgsdw9vOdM/hX81n/AAcJf8FrfHH7ELWn7IX7KV4ll8R9bsVvtY1sKsj6LYz5EKQKwKi6nALhmB8qPDAbnUr/ACxfsdf8Eff+CkP/AAVhivf2gNGCvo17cSLJ4t8Z38oW+nUkSCFis1xcbWyGdUKA/LuyCB9plXCKrYRY/H11RpPa+7/Fb9N2+1jzq+P5ansqUeaR/p7+Avil8LPipavf/C3xPpHiaGPl5NJvoL1VH+0YXfH41320da/y0v2s/wDglD/wUw/4I+3mnftDXU7WGmWtzHHD4u8F6hKY7S4Y/Ik7BYZ4d54XzE8tz8uSTiv69/8AggF/wWV1v/gol4J1L4A/tFTQD4s+DrRbs3karEuuaYGCG48tcKtxC5VZ1QBWDK6gZYCM34T9hhfr+BrqtRW7W6/F/PZrtbUeHx/PU9jVjyyP6OBn7orH8Sj/AIprUlH/AD6z/wDoBrf245rE8S8eGtS/69J//QGr5Kl8cfVHdP4X6Hzl+xRDs/ZW8FqT/wAukmf+/wBJX1ARg4NfL/7E4I/ZT8F78/8AHpJ/6Okr6jKnk16nEP8AyNcX/wBfJ/8ApTOPKv8AcqH+CP8A6SiLbg5FL05FOABPNfhB/wAF5v8Agq0v/BOP9nGLwf8ACe9jHxZ8fRy2+hrw7abaL8s+ouhyMoTsgDDDSnPIjYVx4DAVsZiIYagryk7f8F+SWrOqrUjTg5zeiP2v1D4hfD3TvEcfg/Vdf0y11iXASwmvIY7p93TbCziQ57YWuuMexirDBHY1/jM/EjwJ8a4vDmgftJfFIXs0XxCutRn03V7+VpLrUJdPkRLmfe5MjASyBfMJ5dWA+6a/04/+CCXxv+JP7QX/AASr+Gfj34tanNrWt241HSXvrlzJPPDp13LBA0rtku4iVVLEkttycnJr6niLhD+zMLDEwrKacuV6Ws9dtX1TTOHB5h7ebg420ufsHtxzXy5+2yGH7KnjXHX7En/o6OvqU8nIr5i/bUAP7KfjX/ryT/0dHXhcPf8AI1wn/XyH/pSLzVf7FX/wS/8ASWfQHhsbvDem57WkH/oArZ2YrN8Mr/xTem/9ekH/AKAK2GU9q8yt/El6s7Kfwo5/VfEPhrQZEi17UrSxaQbkW5nSEsOmQHYZHuKyP+FgfD3/AKGDS/8AwNh/+Lr+Mf8A4K9/8G/v/BRH9sT9u/xh+0f8H9Z0PxJ4b8Stby2EWq6o1pcabHFCkZtRHIjL5aMpZDG2CGyQGzX5lH/g1k/4KuDrp3hH/wAHqf8AxqvscJw3lVWjCpUzKMZNJtWWj7ayW3ocNTF14yaVFtd7/wDAP9G4+P8A4ek5HiDSx/2+w/8AxddBYajp+q2i3+lXEV1AxIWWB1kQkdQGUkcfWv8AK8/bT/4IgfttfsA/BST49/tIHwxYaEL2DT4UtNXW5uri5uCdscUQjBchVZ25GEUntX7B/wDBolP8b7n9or4pWmmXl0fhzaeHYW1G2d2NoNWmuU+yMiE7RN5SXGSMEp17V0Y/g7D0svqY/DYxVIx8rJ6rS/M9dSKWYTlWVGpTs35n95WBj600hoyHTqKtFFPTpTWOBivg2j00fxxf8F0fgHpfwy/apt/ij4dgWC08d2K306IMKL6A+VO3HGXGxz6sxPevxHr+oX/g4WtUbR/hrPgbg+pLnvjEHFfy9VvTfun8j+I2Cp4bP8TCkrJtS+ckm/xbCiiirPhj/9L8t6KKK9g/gcK/pq/4N5XBn+Jy45EWlnP/AAKev5la/ps/4N5Qvn/E7PXytL/9CuKip8J+g+F//JRYb/t//wBIkf00hQQDUyKcbhUS521MG7etc5/WKP8AJ8/4Li654g17/grL8eLrxO7+dB4kktY93Vba2hiigA9hEq4r/UX/AGaPCvw/8B/s4fD/AMHfCmGGHwxp3hzS4tLW3x5Ztfs6FGXHB3g7ie5JJ5Nfxt/8HNv/AASZ+J+qfFG4/wCCi/7Pmjz67pWp2kMPjOxsozLcWU9ogijv/LXLNBJEqJMQD5bJub5WJX4L/wCCaX/Byj+0D+w58H9N/Z5+K/hW3+J/g/Qo/I0aR7xrHUrC3HSATeXMksKdI1dAyD5Q20BR+tZlgKmeZNhJ5c1J01aUbpa2S66XVtL2undHg0ascLiKiraKWzP7+/2v/CHw98ffsn/E3wd8WY4ZPDV/4W1ZdRFxjy0gS2kcuSeAYyodT/CygjkV/lqf8Ee/j7q/7Nv/AAUo+DPxL0+doYJvEVpo9+AcCSy1dvsc6t6jbNu+qg9q/aL9o/8A4LO/t6/8FvdStf8Agn1+xh8PB4P0vxnIltqyWty9/eT2ZYbzd3flxR2tkv3psIC4G0sQdjfgF4R+GH/Csv8AgoLo/wAGPDt6dUPh34i2uiW92q7ftDWeprAsgXtvK7gO2a7+FskqYPB4rC41pSqRu4XvaNmru2mv6fdljsSqlSnOnsnuf7C7qySNG3VTisPxGpPhzUQv/PrP/wCgGuhvObuXH99v51z3iP8A5FvUh62s/wD6A1fjVL44+qPoanws+b/2KP8Ak1jwYM5xaSf+jpK+pW3AV8t/sThR+yt4NAHH2SX/ANHSV9RbjkCvU4h/5GuL/wCvlT/0pnFlX+40P8Ef/SUeL/tE/tAfDH9lf4G+Jv2hPjHfCw8N+FLGS+vJON77eEijBxullcrHGv8AE7AV/my/CHwF+0T/AMHD3/BVS88QeNJJtP0vU5hfaxPES8Ph/wAM2jBY7eEnjftIii/vzOZCPvGv0J/4Of8A/go9qfx2+O1l/wAE8PgzdSXPh7wPdxy+IFtSXOoeIJBiO2wv3xaK+3b3ndhjKCv6bv8AgiN/wTX03/gnF+x7YeHvFNrGPiN4zEOr+K7jALxzsv7myDf3LRGKkA4MpkboRX1+ASyLKvr8l/tNdWh/dj3/AF/8BXc5qv8AtVf2S+CO/mz+af8A4Ov/AIaeBPgzq37Nvwl+F+mw6P4d8OeF9W0/TrKAYSG3gmtlRR6nAyzHliSTyTX9AX/BtSM/8Effh7xn/iZ6/wD+nGevw2/4PDMf8Lb+BGP+gLrn/pRb1+5P/BtSP+NP3w9/7Cev/wDpxnqs1k5cJ4WUnd8/61AoK2PmvL/I/eDHevmT9tUBv2VvGiE4H2JP/R0dfT4UDBFfMH7ayg/sq+NCOP8AQk/9HR18dw//AMjTCf8AXyH/AKUjpzX/AHKv/gl/6Sz6G8NYHhvTSP8An0g/9AWtlvm561ieGi3/AAjem4/59IP/AEAVsElzmvMrfxJerOyn8KEYAGlHzYVRyegFIR+dfk5/wWh/b9tv+CeX7C/iL4m6DcrF418R7tB8Kxk/P/aF0h3XAHdbWINMT03BFP3hWuDwlTE14Yekryk0l8/07hUqKEXOWyP40/8Ag5P/AOCgFx+1/wDtqr+zh8NLpr7wb8JpZdKhS3O9L3XZSFvJVC53+WwW2j90Yj79f2Z/8EYP2B7b/gnr+wr4a+F2u2yxeMvEAGv+KZAPm/tG7RSICe4tYgkI7blY/wARr+Lv/g25/YGn/bF/bh/4aA+JFs194O+Ezxa1dvcAut7rcrE2ULFs7irq1zJnP+rAP3q/0nHLHLnOTya+74yxVPCUKOR4Z+7TScvN9L/e5P1XY8vL4SqSliZ7vb0ByVOKiJp4wxyaRl7jpX56eqfzZ/8ABwuQNG+GmOu/U/5W9fy8V/UH/wAHDGRo3wzx/wA9NT/lBX8vla09j+U/FL/koa/pD/0iIUUUVZ+dn//T/LeiiivYP4HCv6bv+DeUjzfiav8A0y0z/wBCnr+ZGv6bv+DeX/W/E0n/AJ56YP8Ax6eoqfCfoPhf/wAlFh/+3/8A0iR/TUOlKB2FIvIxUi5z0rnR/WJ+F3/BSb/gvZ+zj/wTS/aG0X9nX4heEtd8UapfWEGqalPpbQxx2FpdO6R4EpBnkIRmKAqNuPmycD6H0j9gf/gkX+3h4O0b9qLRvhP4L8Xab4tt11C21e1sVtmuRJ180QGI+arZWRZBvVwVbkV8W/8ABdn/AIIo3P8AwUp8PaV8bfgTd2ul/FjwrZtYxRXreVaaxp4YyLbSSYPlSxuzGGQ/L8zK+AQy/wAc3w38Yf8ABcD/AIJH6rqPw88C6f45+HtpcTmS4sH0s6jpE0vQyxh4ri0ZmAH7yI5YYyTX6HlWTYXG4GnPLMT7LFLSacmr/drbs0muj1PKr4mdKq1WhzQ6WR/oV/GTWv2O/wDgkZ+x340+Nnw/8JaB4B0TQLGSaG00m0is21HUWUi0t8qA80ksu1RuLEDLdASP883/AIIdfAPxV+2L/wAFY/h9fatE15b6Fq8njfX58ZVY9Pf7Tlj/ANNboxRj1L1ueIfAf/BcL/gsp430rSPH+leMvHENnL/osmp2Z0jQbAycNKSY7e0jOOrAGQjgZ6V/cv8A8Ebv+CSXgn/glr8E72x1K8g8QfEjxaIpfEeswoRCqxZMdna7gGFvESSWYBpXO4gAKq+hOVLIMvxEKldVMVW00d7KzV299Lt3druytpcxSliq0Go2pxP2UHzMZGPvWF4kUt4b1H/r1n/9ANbS4Kn1rF8SSY8NakT1+yT/APoBr8vpfHH1R7M/hZ84fsUA/wDDLHg0MMH7JJ/6Okr6oj+WRWU7SDwSM4r5Y/YoJb9ljwY2c5tJD/5Gkr6mAHRq9biH/kaYv/r5P/0pnDlX+5UP8Ef/AElH+TZ8a/2Wv+CkX7KP7bWt+OtR8BeJv+E40HxNc61aaxFo0uqW1xcm4aaO8icwzQTK7ESISGAOMgMOPs3/AIevf8HFmf8AkM+Ov/CRi/8AlfX+mXHcXUQ2xSMo9iRT2vbw8ea//fRr6mpx1CtGKxOBpzaVrvX7rp2XkYrK+VvkqtH+Ql+3b+1J+3/+07r3hu//AG973WrvUNHtriLRv7a0pdKdYJnUzeWq28G8FlXJIbBGMivuf/gl9+2b/wAFmfhpf/D34Ofsbr4j1nwGNbC22jpooutGnFxc7rtZLk252IWZzI/nL5fJyuK/b7/g7K/Za/aL+MXin4P/ABi+FPhHVvFeiaRp+paTqEmk2st9Ja3M00UsXmxxK7qsihgr425UgnOM/t7/AMEFfgb8Wv2cf+CV/wAOfhj8adJufD2vM+qajNpt2pjuIIr+8lmhEsZ5RzGysUYblzggHIr6LH8R4RZFRrrD03zNr2elo/Fra36LffU5KWCn9alHnei377H7At98gYxk9ORXy9+2uR/wyt40Ud7JP/R0dfUCqBk96+XP2193/DK/jTZ1+xJ/6Ojr80yD/kaYT/r5D/0pHpZp/uVf/BL/ANJZ9E+HMjw3poHUWkH/AKAK1wPbr2rK8OD/AIprTcH/AJdIM/8AfArZG4DpXl1fjl6nZT+FEYjZnCLyW6V/mJ/8F/P29dQ/b/8A2+bjwD8Lp5NU8GfDyV/DPhyG2y63160gW7uY1H3mnnAjjI+9HGmOtf6FP/BQq0/aAv8A9hz4q6b+ytDJc/EO68OXsOhxwELO08q7X8kkged5Rfyuf9ZtxzX8W3/BvP8A8Ed/jprn7Ytt+03+1n4D1fwp4W+GZ+26bba/ZSWb6hrgOLfZFOqu8dsczM+3b5ixjJycfdcGywuDpYjNcRJc1NWjG+t2u3nsn6nm5iqlRwoQWj3Z/W5/wSQ/YS07/gnj+w94V+Bd1DGPFF2n9seKJ0wTLq94qmVN3dbdQkCe0ee5r9L/AEzQNzk5pCQRz1r4nFYmpiK069V3lJtv5nowgoRUY7IRl53CmnpingkDFNPSsCj+av8A4OGj/wASj4Zgf39T/lb1/L3X9Q//AAcM8aJ8M/8Arpqf8rev5eK2p/Cfyn4pf8lFiPSH/pEQoooqz87P/9T8t6KKK9g/gcK/pr/4N5Wbz/icCOPK0v8A9Cnr+ZSv6Nf+CEWveMfDej/FDUvA2h/8JFfhdJUWX2hLXKlrjLeY4IGPTvTVJ1GoRtd92kvm20l6t2PvvDOahxBh5vZc+ybfwS6LV/I/qlCjA9akXJOfSvkw/GD9qELlPhEW+ut2w/8AZaVPjL+1MFx/wp/r1H9uW3/xNd39g4n+en/4Opf/ACZ/UX9qUf5Z/wDgup/8ifWp55qSO4uIVKxSMoPoSK+SR8YP2o2+b/hUJ+n9t23/AMTTP+Fw/tRHg/CEj/uN23/xNP8AsHE/z0v/AAdR/wDkx/2pR/ln/wCC6n/yJ9cNNPLzKxbHTJzSYOfm4zXyV/wuP9qEDA+EJ/8AB3bf/E08/GP9qMf80gPp/wAhu2/+JpPIcT/PT/8AB1H/AOTD+1KP8s//AAXU/wDkT62+QLgHFYXiYA+G9RI/59Z//QDXzIfjF+1CoGfhCff/AIndtn/0GszXvjD+0/Pol3bj4SGMSwSrJJ/bVsRGhQ5b7vOBzirpZDiVOPv09/8An9S/+TJnmlHlfuz/APBdT/5E6H9icN/wyt4Mz1FpID/3+kr6kyTxX5Y/sz/HL4veD/gX4b8M+Gvh6dZ0+0tmEN//AGnDD9oDSOxbYykrySME9q9yP7Svx9P/ADSkj/uMQf8AxFd+e5TVnmWKmqlKzqTetakn8T3TndPyeq2Z5uW53hIYSjCTldRivgn0S/un22RjinDacA18Rn9pb4/AfL8KSf8AuMwf/EUn/DS/x8K4b4UEH0/tmAj/ANAry/7Grf8APyl/4Po//JnZ/b2C/ml/4BP/AORPt+J3ibdExU9ODg1GRnk818Qf8NL/AB/DfL8KGI9f7Zg/+IqT/hpf4+kf8kpP/g4g/wDiKP7Grf8APyl/4Oo//JiWfYLvL/wCf/yJ9vAgjHSvlz9thc/sreNFQ8/Y4/8A0dHXnzftMftBZ/5JOcev9tW//wARXhf7Tfx0+Mni/wCA/iXw34k+Hh0XT7q1H2m//tSGf7OqyK27y1UFuQBgHvXqZHlFWOZYWTqUrKpB6VqTfxLZKd2/JavZHHmOd4SeErQi5XcZJe5NdH3ifp54ZYHwzpxQcfZIOvb5FrbYlhivjPw98Yf2nxotnbRfCQyxx28Sxzf21bASKEGGxtyMjnFbDfGT9qMcL8HiT6f23bf/ABNcNXIcTzy96nv/AM/qX/yZ6VPNKPKvdn/4Lqf/ACJ9ZbRmghpGyTn618mf8Lk/al3c/B8/+Du2/wDiaX/hcv7Um4qfg8VHqNctv/iaj+wcV/PT/wDB1H/5Mr+1KP8ALP8A8F1P/kT6wfcDjPAoCBhk18kv8Zf2otwVPg+SPX+27b/4mj/hcn7UwJH/AAp49f8AoOW3/wATT/sHE/z0/wDwdR/+TF/alH+Wf/gup/8AIn1oRgjFNJIBFfJJ+M37VHb4On/weWv/AMTUUnxo/arC5/4U0T9Ndtf/AImn/YGJ/np/+DqP/wAmH9qUf5Z/+C6n/wAifjP/AMHDRxo3wzXv5mp/ygr+Xiv6RP8AguV4k+IHizwF8NtW+JHhweF9QFzqqLZfakvP3YFvh/MjAXn06iv5u68+dGVKTpyauuzUl8mm0/VM/mDxNmp5/Wmr2ahumn8C6PVfMKKKKk/Pz//V/LeiiivYP4HCv6bP+DeIj7R8TmH/ADx0v/0K4r+ZOv6a/wDg3lP+kfE0f9MtM/8AQp6ip8J+g+GH/JRYb/t//wBIkf03ru204EkHtimBiOlKcE+lYn9YDw/OKUsScCvlf9sL9sj4A/sJ/BHUPj/+0ZrH9laJZMIIIol827vrpwSlvbRZBklfBOMhVUFmKqCR/Fn+0H/wdzftRa94luIv2Zfh54d8K6GrkW8uv+dql/InZnEckEKEj+FVfH949a97KeHMfmScsND3V1ei/wCD8rnLXxdKjpN69j+/NTjrTwxHSv8APx+BX/B3H+194d8RQD9oTwB4X8XaIXAnGjifSr1U7mNmluISwHQNGAfUda/tK/Yg/bm/Z7/4KDfA20+PX7O2pPd6e8n2a+sblRFfabeKAWt7mMFtrgEFWBKOpDKSKebcNY/LoqeJh7vdO6/4HzChjKVZ2g9ex9i7iSc1i+JWx4Z1ID/n0n/9ANbJ4rG8SgN4X1PP/PpP/wCgNXiUvjj6o3n8LPz5/ZXI/wCGdvCRH/Pl/wC1Hr3+vAP2V8D9nbwiF6fYf/aj17/XFxJ/yN8Z/wBfan/pbPzvCaUKf+FfkFFfBv8AwUE/4KIfAb/gnP8ACBPid8YpJb7UNSd7fRdEsyv2zUbhACwXdwkSAgySt8qAgYLFVP8AHt8U/wDg5p/4KIfEXxPLH8GNJ8PeD7BmJgs7fTzqt1s7b5Zywc+pWJB7V35Hwdmea03Ww0Eqf80nZP03b+SsdS1P7+6K/gW+Dv8Awc7ft7/D/wATxQfHPQvD3jTTY3AubY2baTehe+yWE7FbHTfCwr+x/wDYY/bo+Bv/AAUC+CEHxs+CFxKkccv2XU9Mu8LeabeBQxhmVSQcg7kdSVdeRzkCc84QzLKYKrioJwenNF3V/PZr5pCaaPsqvAf2qFVv2dvFyt0Nj/7Ole/V8/ftWHH7Ofi8/wDTj/7OlcXDf/I3wX/X2n/6Wjlxj/cVP8L/ACZ+g3hggeGNNTsLSDA/4AK3Fkwcd6w/Cwx4Y0z2tIP/AEWta5VtxFdtb+JL1Z+i0/hRMzDJI6+1Q/Nt3Gvjb9uj9uz9nz/gnp8Crv48/tC6g8Fkr/ZtO0+1AkvtTvCCy29tGSAWwMszEJGuWYgdf4gfj9/wdc/t/wDxD8VzQ/s8aD4d8A6MzkWsElp/bGoMnbzJZyIi2OoSBQPfrXuZPwxj8yi54ePuLTmk7L5bt/JHPiMbSou03r2P9ETcRwOKXPOetf50/wAEv+DrP/gop8PfE8Q+OWj+GfHmlI4+02r2J0m829/LmtzsVsdN8Lj2r+2T/gnr/wAFF/2ev+Ck/wAER8ZPgRcS281lKtrrOi3u1b7S7tl3COUKSrI4yYpVOyQA9CGVazfhfMMtiqmIinD+aLuvns180LD42lWdoPU+88lj70hJNJluo60NnAx1r546z+a//g4ZYjSPhmCP49T/AJQV/LxX9Q3/AAcON/xJvhkPWTU/5W9fy81rDY/lPxS/5KGv6Q/9IiFFFFWfnZ//1vy3ooor2D+Bwr+m3/g3kB874nf9ctL/APQriv5kq/pr/wCDeR83HxOQdodL/VrioqfCfoPhh/yUWG/7f/8ASJH9Ng6ClFN4GCadWSP6vP4Qv+DrXwr+1j8UP2uPhp4K8M+F9c1rwNa+HwdFGmWc11BPrF3cSLdL+6Vh54RIFCn5tmCOCa/ev/gjx/wRv+BH7Df7N3h3xF8V/B2m618Xtes477X9R1S2ivJbCWcBxZW3mB1iSAEI5TBkkDEkjaB+6ySzR5EbFQfQ4poDFgoGSegr6PEcSV6mXUstprkhHdp/F6/m+71OSGDiq0qz1b/A/nE/4OFf+Ccn7MHxV/YJ8c/tL6Z4Y0zw749+HVkmr2msadbR2ktzAkqJNa3HlKomR0c7N4LI4G0gFgfwE/4NL/it4x8O/t9eLPg9YTSNoPirwjdXd7Bk+WLnTJoWglx0DKJZEz6Pivr3/g5d/wCCwXg7xT4e1H/gm3+zjqEeooLmNvHOrW7hoVa1cSJpsTDhmWRVe5YcKVEfXfj61/4Nff8Agmd4y/Zz+F+sftw/Gqwk07xB8RbGOx8P2E6lJrfQ96zNcSKeVa7dUZFPIiQN/Hx9bRlUwnC9WOPf8R/u4veztb8U5enqcEkqmNi6XTdn9ZRGMAHk9qwvEuf+Ea1MNx/ok/8A6Aa20wWwaxvEhB8Nal/16T/+gGvzKl8cfVHsT+Fn59/srHP7O/hL/ry/9qPXv9eA/ssMrfs7+EmXobL/ANnevfq4uJP+RvjP+vtT/wBLZ+dYX+BT/wAK/I/jX/4OAv8Agn5+39+1j+234a8W/BDwbqHjDwi2gWml6dJZuhgsLkSyNcCfcy+TuZlcyMApXHOVxX9Fn/BPH/gn78G/2A/2ftD+Gng3SbKTxMbWKTxBrghVrq/v2UGVjKRv8pWJWKMEKqAcZJJ+/K/mW/4K0f8ABeD4wf8ABPr9qU/s4/Df4eaXqsNtpdpqEup63LOguWuwWxbpCUGyPG1mLElwwwMc+5hsdmueYahkeEiuWmm7J8vMl1ld2dr7Lq7+nUry0R7X/wAHE37M3wN8f/8ABPrxP8ePEelWVp4w8FS2FxpWrpEkd0/2i6igktmkADSRyJISEYkBlDDGDn8b/wDg1K1nxfF+0v8AFTw/ZGQ6DP4Xtri8XnyxdxXarbk9t2x5gO+M1+cH7UP/AAU8/aT/AOCr3ivRvhT+0T448OfDDwJb3S3KwJb3a6XHMPlE0/kJd3M8iKx2bsIuTjaTmv7Uv+CQX7F/7LP7IX7MEUv7NHimz+IR8VyJd6v4ss3R01CeIFVjjCM3lRQbmCREl1LMX+ZjX1WY06uR8MzyzHtyq1Ze6km4xV07c1raWbsnu+12Nqy1P1br5/8A2qv+TdfF3f8A0H/2dK+gK+fv2q/+TdPF3/Xj/wC1Er854b/5G+C/6+0//S0ceL/gVP8AC/yP0E8ME/8ACN6Z6fZIP/QBW4crz1zWB4az/wAIzppP/PpB/wCgLW9BJtnSQ87WBx9K7q3xy9Wfo1P4Uf5jP/BxN+2J4p/a6/4KUeIPhjotxJdeGvhfMfCmi2cZ3I14jAXsoXoZJbnMeepSNB2r+3T/AIJO/wDBKT4H/wDBPD9njQdJ/wCEesdR+Jup2UNz4l16eBJrtryVQz28LsC0VvAT5aomA20u2WNf5vPw6+I/gv8A4ePaX8YvjdcGPQIviMNd1uUqZG+zRaibmf5erEqCAO5OK/cz4l/tT/8ABdH/AILo+Ndd8QfseaTr/hj4U2t3Jb2dnpF8ui2CKDwt1qDyQG7uSuDIquyoTgIo6/see5PWlg8Nl9GqqVCEbzlJ2TfRebbu2tr6voeBha8faTqyXNJvRI/ri/4Kb/8ABJj9nj/go78FdR8LeKdGs/D/AI5t4WfQPFUFqqXVndKMqszIFaa2c/LJExOAdyYYA1+T3/BAX/gjf+2Z/wAE3vj54++KP7R+qaPbaPrWjLo1rp2kXpvRfSrcJKl0/wAiCNYlVggb94fNOQoBz/LH8a/AP/Bav/gk94o03xx8TtY8ceA/tc+y01W31mS/0y4lHzeW0kc01s7EAnypRlhn5SM1/Yj/AMEH/wDgtPf/APBR/wAOan8Cv2gIrWy+LPhW0F6Z7RBDb61p6sEa4SIcRzxMyiZF+Qhg6ADcq/P4/LsywOUVIYbERrYWW7Wrjr01atfezdt7LVnVSrUatdOcHGa/E/ov70jdMUucjJprbe4r84PXP5rf+DhsD+yvhmf9vU/5W9fy+V/UP/wcMqBonw0fjIk1MfmIK/l4rWGx/KXij/yUNf0h/wCkIKKKKs/PD//X/LeiiivYP4HCv6af+DeNT9r+Jx/6Y6X/AOhXFfzLV/TV/wAG8fF18Tj6w6X/AOhXFRU+E/QfDD/kosN/2/8A+kSP6bBheW5p4AJwKbgYpVPfvWR/V44bmYBQSTwK/jv/AOC9v/BfWL4Tx61+xF+w5rSv4pIks/FPiuzkBXTAflks7KRTg3PVZplOIeVU+Zkp6D/wcef8Fj/iN+yiyfsK/s0yy6P4t8SaSl9r3iGM7JrDT7wuiW9oRys8yoxebrGhAT523J/Hz/wTr+Mf7FXwC+PUHxl/bX8Ga18RdP0Qpc6XoWntbraT3obIkvjcODJHGQGWIDa7ffJUbW/SuFOFv3P9qYum5pawgrXl2bvpbsn6vTfx8djve9hB2fV9j+hX/ggp/wAEELr4sXOjftyftzaQ6+Fw6X/hjwxfId+qvncl7eo3P2bPzRRNzOfmb93gP/eAIwihRhQoAAAwAB0AFfyRr/wd8fshooRPhF4xCqAABcWAAA6YAk6Cvsf9g7/g46/ZN/bu/aR0X9mDRPCHiTwjrviQTJpdxqRt57WeeCNpTEzQyFo2ZEYqSpUkYJGRXmcQ4HPcbUnjMXQahFOyurRj9/3vqb4WrhaaVOnJXf4s/oYUe/HtWR4lAPhnUl/6dJ//AEBq2QMDFYviYY8L6l3/ANEn/wDQGr4ul8cfVHfP4Wfn1+yqAP2dvCQHay/9nevoCvnv9lEk/s5+ES3X7F/7UevoSuLiT/kb43/r7U/9LZ+c4T+BT/wr8j5P+IX7dn7Hfwn+Nmm/s4/En4jaLovjjVjCttpFzOVmLXP+pV2AMcbS5GxZGUtkYByK+gfFXw6+HvjiSJ/HXh/TNae3BWI6jZw3RjB6hTKjbc9wMV/CF/wcffsO/FT4S/tdaj+2ZpVrcXvgn4gfZGk1CIFhp2qW8KQNBKw/1YkWJZIWOA2WUcrX2D+xV/wdBaJ4M+FWl/Dz9tHwhq2ta1pFulqPEOhNDI98kQCq9zbzvFtmIA3ukhDn5tqkmvqKnBFWrl2GzHJ5uq5L31dJxl1tts7prfrqnp18vY/VD/grr/wSj/ZJ+Nv7Jnjr4qeDvB2leEvHfhDR7zW7DVdHto7EzGwjaZ4LlIQqSpKiMoLKWRiCpHIP803/AAbiftU/ED4Qft8aP8BLK9lk8J/E2G6s77TyxMK3ltbyXFvcqvRZFMRjLDqjkHOBj6h/4KYf8HG1n+038DNb/Zz/AGVPCeo+HNN8UW72Or61rTxC7azk4kgt4IWkVPNX5XkaQnYSAoJ3DL/4NrP2AfiJ42/aFi/br8badLp/g7whb3UGhzzoUGpancxtAzQ5HzRW8buXcfL5hVQSQ2PrcFhMVgOGMZDPHZST5Iyd2nb3bb296zS6Wb0GttT+6evn79qz/k3Txdj/AJ8f/aiV9A18/ftWf8m5+L/+vH/2dK/KuGv+Rvgv+vtP/wBLRx4v/d6n+F/kz9AvDmD4Z031+yQf+gLW9bsizpJJ90MM1g+GVH/CMaYf+nOD/wBFrW1wfm7V3Vvjl6s/RofCj/HA/bK+FuqfBX9rr4n/AAi11DbT+H/FWrWTbhjCJcybG+hQqw9Qa/1yf2ZfhP8ADn4Efs6eCPhB8JLWGz8N6BotlbWKQABXTylYykj7zSsTI7dWZiT1r+M//g6C/wCCWfjS0+I8v/BSD4JaVJqOh6vbw2/ja3tULvZXVuoiiv2VefIliCRyv0R0DNw+Rxf/AAS6/wCDnq1/Zu+Bejfs5/tpeFtU8U2Xhe2jsdH8Q6I8T3v2KEbYoLqCd41kMSgIkqyBigAZSRuP6rntHEZ7lWGxGB95x+KKet7JP7rPzs7o8TCyhha84VdL7M/sb/b8+EHw4+PH7E3xT+GHxXt4p9FvfDOpzSNMBi3mtLd54bhSfuvDIiyK3Yj61/m7f8G/HirxH4a/4K6/BaXw87q2pX15YXSpnD2tzY3AlDewA3fVRX6df8FYf+Dlqb9rv4Iat+zH+yH4Y1Hwj4c8Swm113WtYeMahc2bfftoIYWdIUlHyyuZGZkyoCgkn2v/AINbv+CZHxBk+J7/APBRz4v6ZLpegabZXFj4OjuUKSX9zdqYp71FOD5EUReON+kjuSvCVGWYOrlGRYuWYe77RNRi3rdpr73f5JXY61SOIxNP2Ott2f3RjHU/lUW4AZ9aXpx/OmYb/wCvX5Se4fzY/wDBw0caP8M8HjzNT/lBX8vNf1Df8HDYB0b4ZsO0mpj9IK/l5rWnsfyl4o/8lDX9If8ApEQoooqz88P/0Py3ooHPNFewfwOFf00/8G8hzc/E0Af8stL5/wCBT1/MtX9IX/BBLxx4Q+Hmn/FLxL461KDStOjj0lGuLltqBma4wCeetHs51GoU03J7Jat+iPvvDOcY8QYeUnZe/wD+kSP6lVUEZPanYGeOlfOC/tg/stPyvjzSOf8Apt/9apv+GwP2VwDv8eaQP+2x/wAK7P7DzL/oFqf+AS/yP6l/tLCf8/o/+BL/ADPmb9tL/gkl+wb/AMFAPGOnfEb9prwfJqfiHS7UWMWo2N7PYXD2yszLFIYXUSKjMxXcCVyQDjivi7/iGX/4JDYz/wAIVrX/AIP73/4uv1oX9sH9lhxgePdIx6+cf8Kcf2vf2WFAJ8faRj/rsf8ACvToriKjBUqUa6itklOy/Axlicvk7yqQb9Y/5n5Jj/g2Y/4JDdT4K1r/AMH97/8AF19M/sm/8ES/+CcP7FPxetPjz8CfBNxb+K9Oilisr3UdRub82vnKUd4kmcorshZd+0sFJAIya+0D+2B+ywPl/wCE+0j/AL/H/CnD9r/9ljbx490j/v8AH/Cqq/6x1IOnUVdxejTU7NeegRxOXRd1Uhf1ifSqAY3etYXicbfDWp46/ZJ//QGrwkfth/strx/wnmkf9/j/AIVjeJP2wP2X20G9tYfHOlSTT28yRqspJZmQgAcdSa82lkeZc6/2Wpv/ACS/yNJ5lg+V/vof+BL/ADPBf2Uxj9nPwiD/AM+P/tR6+gq+I/2ePj58FvCHwR8N+G/E/iewstQtLTbPBLJh423scMMcHBr2UftP/s8ngeMdM/7+/wD1q5OIchzOea4ucMJUcXUqNNQk005vVO2x8BhcRSVGmnNXsuq7HrXijwt4Y8b+Hbzwh400611fSdRiaC6sr2FZ7eeNuqyRuGVlPoQa/F/4p/8ABvB/wS4+J2tS69Z+EdS8KSzsWeLQdTlt7fJ/uwy+ciD2QKB2FfqQf2nf2el4PjDTOf8Apr/9amj9qD9ngnaPGOmZ/wCuv/1q58DguIsG28JRrwvvyxmr+tlqdCxVJae0X3o/NP4Of8G/f/BLv4O63D4j/wCEIuvFd3bsGjHiO/lvoAw6EwL5cL/R0Ye1fsppWk6VoOl22h6Faw2NlZxrDb29vGsUMUaDCoiKAqqBwAAAK8Xb9qD9ndT83jHTP+/v/wBak/4ah/Z3xn/hMdMx0/1v/wBaljcBxDjJKWLo15tbc0Zu3pdaA8XSe9Rfej3ivnz9q3P/AAzl4vx/z4/+1Eq+P2nP2eyMjxhpn/f3/wCtXi37Rvx9+Cfin4I+JPDHh/xPYXl/fWnlwQRSZeRt6nCjHXAJrp4eyHM4ZrhJzwlRJVKbbcJJJKSu3oc+KxNF0KiU1s+q7H6u+G1b/hGdMJ/59IP/AEBa2R15r5c0H9r39lq00Oxsbjx5pCSwW0KODMRhlQAjp1BrUH7Y37Kjf8z9o/084/4V2VcjzJzk1ham/wDJL/I+/hmWE5V++h/4Ev8AM+iLm1t7y2ks7yNJoZ0aOSORQyOjDDKynIIIOCDwRX4kftAf8G7X/BKj9oLxLceMbzwJc+ENRu3MkzeFr59Ngd2OSfs2JLdST/cjUV+l3/DYf7K+P+R+0j/v8f8ACmn9sf8AZUUZ/wCE+0f/AL/H/CujCYHO8LJzw1GrB+UZr79NSamOwE1adWD/AO3o/wCZ+anwB/4N2/8AglP+z94lt/F9l4DuPF+o2jiSF/FN9JqUKOvIP2bEduxH+3Ewr9tbW1t7G2isrKNIYIEWOOONQiIijCqqjAAA4AHAFfOv/DY37KjDK+PtI/7/AB/wpw/bG/ZXK4Pj7R/+/wB/9ajF4HO8VJSxNGrN+cZv7tAp47AQXuVYL/t6P+Z9GrmnA5XFfNR/bJ/ZSH/M/wCj/wDf4/4UN+2Z+ykv3vH+jf8Af4/4Vyf2Dmf/AEC1P/AJf5Gn9p4P/n/D/wACX+Z+IP8AwcNbRpHwzXv5mqfyt6/l6r+lD/gu/wDEjwJ8UvB/w28R/DvVbfWLCO41SFp7ZtyBwtuSucDkV/NfXHKlUpN06sWpLdNWa9Uz+XfE6cZ8QV5Qd01DVbfBEKKKKR+fH//R/LcccUUUV7B/A4V/Sx/wb5aZpuq3HxPtNVt4ruEw6WTFMgkQkNcYOGBH6V/NPX9NH/BvJ/x9/E7/AK46X/6FcVMm0ro+/wDDFJ8Q4dP+/wD+kSP6RV8CeBev9h6cD/16Rf8AxNTjwL4Ezg6Hpx/7dIv/AImulXJHFHI5o+sVf5397P6t9jT/AJV9xzB8C+Ajz/YWnf8AgJF/8TS/8IJ4FYY/sPTuP+nSL/4mulp2Cfw5o+sVf5397D2VP+VfccqfAvgQ/wDMC07/AMBIv/iad/wgvgQHA0PTv/ASL/4mvyc+NH/BfH/glT8B/irL8HfGnxOS81W0n+z3k2kWVxqVjaSg4ZZbmBGjyh+/5Zfb35GK/XHwz4j8P+MvDth4u8J3kOp6VqttFeWd3bOJIZ7edQ8ciMOGV1IKkdQa6sRRx1CMZ1ozipbN3V/S5EVRk2opO3oU/wDhAvAZ5/sPTuP+nSL/AOJrE8SeBvAy+GNSZdD0/ItZypFrFkEIeR8vFeiL83yjvWP4lDHwxqeOMWk//oDVhSxFXnj773XVjnSp8r91fcfIn7Evgvwld/sreDr3VNKsru5mtZDJNNbxu7/vpMZZlJOB619UDwD4AIz/AGFpwP8A16Rf/E18/wD7EHzfsn+CmH/PnJ/6Pkr6nyelerxDiKv9q4v33/En1f8AMziyqjD6lQ91fBH/ANJRy3/CB+BMZGh6d/4CRf8AxNCeA/AY6aFp2f8Ar0i/+JrY1XV9L0HS7nXNeuobGxs4mmuLm4kWKGGJBlnd2IVVA5LEgAV+Jfxq/wCDjD/gk18Fdfn8MSfEC58WXdsxSQ+GdOm1C3DDggXB8uB/qkjD3riwlDHYpuOGjObXa7+87JqjDWdl9x+zn/CCeAv4tC04/wDbpF/8TSf8IH4DPA0LTR/26Rf/ABNfjH8Ff+DjD/gk38adeh8MJ8QLnwneXLBIj4l06bT7csTgA3A8yBPq8ij3r9tdJ1bSvEGlW2vaBdw31jexLPb3NtIssM0TjKujqSrKw5DKSDRi6GOwrUcTGcG+91f0CCoz1gk/uMYeBPAY/wCYFp3/AICRf/E18u/ts+EPCdj+yp40vNM0mytrhLJNk0VvGjofOjGVYKCD9K+y8dhXyx+3F/yaV43PcWKf+jo67OHsRVea4ROb/iU+r/mRx5rSh9Rr+6vgl/6Sz2bwv4A8Bf8ACMadnQ9PYm0gJLWsRLEoOT8vU1tr4C8Br/zA9Ox6/ZIv/iav+Gh/xTOm56/ZIOf+ACtcjBrzK2Jq88vfe76s7adGnyr3V9xzP/CC+A85Ghadj/r0i/8AiaY3gTwGTxoWm/8AgJF/8TXyn+2Z/wAFEv2PP2AdG0vWf2rPGMPhx9bMg06zjhlvLy6EWN7RwQI77ELAM5AUEgZzX52D/g5c/wCCQP8A0P2q/wDggv8A/wCNV24fAZnXgqtGnUlF9UpNfeZzlh4Pllyp/I/b5vAfgNjk6Fpv/gJF/wDE03/hAvAg4Ghadj/r0i/+Jr8Qm/4OXP8AgkC3Tx7qv/ggv/8A41X6g/siftp/s1/t2/C6X4v/ALLviVPEei2121hdMYZLae2uUUMY5oZlSRGKsGXIwynIJpYnA5nh4e0r06kY92pJfexweHm7Rs38j3weAfASnI0LTc/9ekX/AMTSf8IB4CIx/YWm/wDgJF/8TXWDPekyDwa8/wCs1f5397NfY0/5V9x/M9/wcF6Vpej6D8M7TR7aGzh83VD5UEaxpnFvzhQBmv5iq/qC/wCDhwY0v4ZY/v6p/K3r+X2nGTau9z+VfFBJcQ10u0P/AEiIUUUUz89P/9L8t6KKK9g/gcK/pq/4N5Bi6+JzesOlj/x64r+ZWv6af+DeU/6T8Ts9BFpf/oU9RU+E/QPDD/kosN/29/6RI/puU7VzQH3DHpSocg8UxR/F+VYo/rAo6xq+neH9Hu9f1iXyLOwgluZ5CCQkUKl3bA54UE8c1/nZf8FJv+C9P7V//BSvxo/7KP7D+l6t4b8D65cHT7aw0tXk8QeIg5wBMYctFE45+zxfw/6x2HA/0WpYobiJ4J0WSORSrqwDKynggg8EEcEGvjT9mv8A4J1/sR/se+LtY8ffs0fDbR/Cet64W+1X1qjyThHOWiieV3MERPWKLYntwK+iyDM8FgZTr4ij7Sorcn8qet2/wto/lucuKo1KqUYSsuvc/wAp39rn9j/40/sO/FeH4GftA2dvpvic6VY6tcWVvMJ/sqX6F0ikdfk81VHzhCyg8BjX+o//AMEiZZJP+CXHwBdySf8AhCNKGTzwIgB+lfwuf8HQ5z/wVr17/sWNA/8ARBr+6L/gkMM/8EtvgCD/ANCTpWP+/dfY8Z4ueKybBYip8Umm7baxZ52X01TxNWC2R+iwbbyKzPExU+GdTA6m0nz/AN8NWmqg8HrWN4nGfC+pYP8Ay6T8/wDAGr8wpfHH1R7M/hZ82fsPEj9k7wSv/TnJ/wCj5K+qRzXyn+w4c/sm+CR6Wcn/AKPkr6sHtXq8Rf8AI1xn/X2p/wClM4cp/wBxof4I/wDpKP4Lf+Dqr9vr4o6v8fbH/gn74N1GbTfB+g6ZZ6tr8EDlP7Tv70GWFJsY3QwQ7GVD8pkcsQSq43P+CRf/AAbWfCr9p39mzw9+1V+2Z4g1e3tfGNv9u0Xw/ockdqy2DkiKa5uHjlYtMBvWONV2oQSxJwPUP+Dnb/glZ8bfiP8AFC2/4KCfs/6LdeJ7B9Kg03xXp9hG013aNYgrDeLEgLSQtERHKVBMZQMRtYlfSP8Agjh/wcO/sk/Db9lHwp+yt+2lfXXgnXvANkmj2WrGzmu7C+sbfIg3/Z1klhmjTEbhk2NtDBskqP0CNfErh6gsk+JW9py6yTs76b7/ADta2hxOEHi5fWdul9j5l/4K6/8ABtd8K/2Yf2bPEH7Vf7GfiDV7i18HW/27WvD+uSR3TNYKQJZra4SOJg0IO945FbcgJDAjBzP+DVH9vf4oaX8eNS/4J/eM9Rm1Lwhrel3esaBBO5f+zb+yxJNHDnO2GeIuzIPlEiBgAWbP1T/wWT/4OG/2SviZ+yl4r/ZT/Yrvbrxtrvj6yfSL7V/sc1pYWNjcYE+zz0SWaaRMxoFTYu4sWyAp4b/g2H/4JWfGz4afEq8/4KBftA6Lc+GbM6VPpnhTTr+Mw3d19u2ie9aJgHjhEQMcW4AyF2YDaoLE6+JfDtdZ38Tf7vm0k3pbTff52vfQFGCxcfq23W2x/a7g18q/txlR+yd43DdPsKZ+nnR19VbjjFfKv7cboP2TfG5Y8fYkz9POjr8/4e/5GuD/AOvtP/0tHdmv+44j/BL/ANJZ9H+Gv+RY03HT7JB/6AK2ax/DWP8AhGNMAHH2ODH/AH7WtgHrxXl1fjl6s7YfCj/OR/4OvvGdxrX/AAUv0zw00peHw94I0uJUJyEa4muZ2wO2Q65r9Ofgp/wabfs4fEb4MeEPiL4o+LHiqw1LxBoenandW0FnZmKGa8t0meNCw3FUZyATzgc1+Hf/AAcceIk8a/8ABYr4i6ZJKqx6dBoWl7mOFQJYW5bJ7AGQk1+y/wC1d/wda6b8JtWi+DX7CfgbT/EOk+HLeHTV8R+IpJVguzaoIi9taQNE/lfL8jySgsOdi1+wVKWbLLMvo5U2m4Xk9LLSLV2/V+Z4MZUPb1pV++h7z/xCB/sq/wDRYvF3/gFZf4V+6f8AwTS/4Jo/BT/gl98GNU+EPwc1LUtcfXtR/tTU9S1Ux+fcTrGIkUJEqoiRouFUAnJJJOeP5UvgJ/wd5/HOw8UW8P7TPws0LV9CkcCefwzNPZXsSd2RLmS4ikI/ulo8/wB4V/Z1+yv+1Z8DP21PgnpX7QX7O+tJrXhzVQVDFfLnt548eZb3ER+aKaMkBkPqCCVIJ+P4j/1go0VTzOTdNvyav6pfgzvwjwspXopXPoj1pgPU0jHJ4poxXxZ6J/Nn/wAHDUajRvhnITz5mpj9Lev5eq/qD/4OGznSfhkv+3qh/S3r+XytYbH8peKP/JQ1/SH/AKREKKKKs/PD/9P8t6KKK9g/gcK/pl/4N5Tm9+Jyf9MdLP8A49PX8zVf0z/8G8fN78Tx/wBMdL/9CuKip8J+geGH/JRYb/t//wBIkf02LuGAOKkGfunqaarcYNSKQMZ7Vkf1gNHXmpQygHHeo2cHGBQAfvUAf5pX/B0Px/wVr14f9SxoH/og1/dF/wAEhSp/4JbfAEH/AKEnS/8A0XX8Lv8AwdDnP/BWvXj/ANSxoH/og1/dF/wSFAH/AAS2+APv4I0v/wBF1+kcTf8AJPZd/wBu/wDpJ5GD/wB7rf11P0XdgRgVh+JD/wAUzqYP/PpP/wCgNWwASKw/EoP/AAjOp/8AXpP/AOgNX53S+OPqerP4WfN37DLF/wBk3wU7d7OT/wBHyV9Vkc5Br5V/Yc2j9kzwSP8Apzk/9HyV9WoQrhjyAc16vEX/ACNsZ/19qf8ApTOHKP8AccP/AII/+ko/iU/4L6/8F5/jh8LPjbrX7D/7E+tv4W/4Rki28T+J7Mj7e96yhntLSQg+QkIIWWVf3hkyqlQp3fOP7Cn/AAbJfHD9sj4c2P7Tv7Z/xFvPBz+Mol1W2sI7c6lrVxDcgOlxdyzyKsTSqQ4QiR9pBbaeK/Dv/grX8LvG/wAGf+Cl/wAa/CnjuF1vZvFuo6rC0wOJ7TUpmureQE9VeKReR7jtX+m5/wAE9f24PgF+3h+zn4c+KPwO1e1ubgafbRaro6yL9t0q8jjVZYJoc71CsCEfG10wykg19/m1WpkuU4aWVRS50uaokm9k1q773du1rI4qEVia81X6bI/jn/br/wCDZP43/sbfDi+/af8A2MPiNeeMH8GRNqtzYyW503WreG2G97i0mgkZZWiUFygEb7QSu48V9I/8ECf+C9Xxv+KPxt0b9iH9tnWn8UnxNm28MeJ7vH29L1VLJaXcgx56TAFYpW/eCTCsWDAr/UB/wUM/be+An7CH7N/iT4n/ABw1e1trhtOuodK0d5F+26reSRssUEMOd7BmI3tjaiZZiAK/zKP+CSnwu8bfGT/gpb8E/CfgOF2vYfFum6pM8IOILTTZluriQkdFSKNuT7DvRlNSpnWU4mWaxT5E3Co0k9m3qrbWV+97MK6jhq8FQ67o/wBb6vlL9uQ4/ZM8cf8AXin/AKOjr6vZtzlhxk18o/txqp/ZL8cb+B9hT9Jo6/P+Hf8AkbYP/r7T/wDS0dubf7jiP8Ev/SWfSvhfJ8Labxx9kgx/3wtap5P0rI8LsB4W0wL0+xwY/wC/a1sEgHHrXl1f4kvVnbT+FH8nv/BST/g2n8U/twftxa3+1V4H+J1l4a0PxlLaz61ZXtjLc3VvNDFHBIbUoyxurrGGVZCm1iRkjFfur+x//wAE2P2Mf2IPhrZ/Dv4I+CNMEsMKpeaxqFrFd6pqEoHzS3FxIhYljzsXbGvRVAr+Hv8A4Kbf8FC/+CjX7Ff/AAWf8beKp/G+uwWfhnXorrSNBkvJU0a78PSBJIIPsufJaKaElXfYW8zc2d4yP7ev2P8A/gpj+xh+2z8LtP8AiV8IfHGkwz3MCPe6LqF5Da6np0xHzwzwSMrfIcgSKDG45UkGvtc9oZxTy/C+0q89BxVuVaLRWUrb6bN+ZwYaeHdWdo2lfqfjv/wcK/8ABJz9nD4n/se+Lv2v/hV4Z0/wr8Qvh9a/2vcXWl26WkeqafGyi4iuY4wqPIiEyRy43grtJKtx+Ov/AAaW/tFeLPCv7XvjX9l+W5d/D3jHw9LrC2xJKR6jpUkYEijoC8Erqx77Vz90V+uP/Bwt/wAFc/2bvAP7Iniv9jn4L+J9P8W+PviBbjSr2LSbhLuDStOdla4e4liLRrLIi+VHEGL/ADFmACjP5Y/8Gk/7MHizxH+0r46/a8vrV4vD3hbRJPD1pcMMJPqWpPHI6Ie5hgjJfHTzE9a9nA+3XC+J+v35fsc2/S1r9Obb59Dmq8v16Hst+tj++UqNu+osd6eucfSkxmvy09s/mu/4OGsHSPhmfSTU/wCVvX8vtf1A/wDBw1kaV8M17b9TP6QV/L9WsNj+UvFH/koa/pD/ANIiFFFFWfnh/9T8t6KKK9g/gcK/pQ/4N5dask8V/Ejw+7BZ57GwuFGeqxSSqfyLiv5r6/QL/gmv+1Jafsp/tN6R46152XQ7wPp2qY5221xj95gdfLcK/wBAamauj6/gTMaeCzvDV6ztG9m+3MnG/wArn96uABxSfN2rI0DXdK8TaNba/olxHdWd3Gs0M0TB0dHAKsrDggjkHvWzWKP7BTvqhuSOtSZ+TFN3YGAOtAY4wOhoA/kM/wCC5H/BBv8Aax/b2/bJsv2mv2ZtS0Oaz1fSbHS9UtNXu2s5LOWx3IJlIjcSxPGQSF+dWB4IIr+mr9kL4DH9lr9lb4efs3yX41WTwP4fsdGkvVUos8lrGFeRVPIVmyVB5AxnmvofO3jvTs5PNetjM6xWJwtHB1WuSntpr219FoYU8PCE5VI7vcToPpWN4kb/AIpjUyP+fOf/ANAatv2NYnigH/hFtTx3s7j/ANFtXm0vjj6o1n8LPmf9hfDfsk+COc5spP8A0fJX1l19q+Sf2Egf+GRfA5HeykP/AJHkr619u9etxJ/yNsZ/19qf+ls4Mo/3DD/4I/8ApKPyL/4Kk/8ABHD9m/8A4KieG7TUvGc0vhXx9osBt9L8T2EaySrDksLe6hYqLiAMSVXcroSSjDJB/kQ8d/8ABr9/wVX+DniqXUPgZq3h/wASRISsGoaTrLaTdFO25LgQlD6gSMPc1/oyjGOetNznpXXlXFmY4Cn7GlJSh/LJXS9Nn8r2Na+BpVXzSVn3R/nOeBP+DX3/AIKr/GTxVHqHxy1bw/4bikIWfUNW1ltWuQnfaluJi59AZFHuK/rs/wCCWv8AwRu/Zv8A+CXvhy71PwZPL4r8f61ALfVPE9/GscphyGNvawgsLeAsAWG5ncgF2ICgfrr0PFObg5HSjNOLMxx9P2NWSjDtFWT9d38r2ChgaNJ80Vr3YJgDnmvlH9umQD9kfxxxx9hT/wBHR19WgY4r5P8A26yR+yP45Zf+fFP/AEdHXHw5/wAjbB/9faf/AKWjPNv9xxH+CX/pLPpbwv8AN4Y0z/rzg/8ARa1tMMnGax/DGP8AhGNMCdPsdv8A+i1rZcd+9eVW/iS9WdtP4Uflp/wU0/4JI/sx/wDBT/wbaWnxVSfQfGGixvFo/ifTVU3lsjHcYZUb5bi3LHd5bEFSSUZCTn+Qv4p/8Gl37fvhzX5IPhZ4s8GeLdM3Hybie5n02429t8MkEiqfULKw96/0PCT3pQN464r38q4qzHL6fsqE7w7SV0vTqvS9jnr4GlVfNJan8H/7Lv8AwaNfGzVfElrqf7YXxE0fQtCicNPp/hbzL6+mUHlBPPFFDDn+9slx/dr+1P8AZz/Zz+DX7KXwe0b4CfALRIfD/hfQYjHbWsWWZnY5eWV2y0ssjfNJIxLMfbAHuCqqHJ61Fzn5a5s24gx2ZNLFTvFbJaL7ur82XQwlKj8C1HYO4L1pQNn3u9Ichtw71n6nqtlpGnTapqUqQwW6NJI7kKqqoySScAAAZJrxToP5rP8Ag4a1exZfhtooYfaFGpTFc8hD5Cg/iQa/mNr9K/8AgqX+1Zp37U/7S15rnhaYTeH9EiGmaY4+7LHGS0ko9pHJI/2QtfmpW0FZH8heIGY08bnmIrUXeN0k+/Kkr/gFFFFUfGH/1fy3ooor2D+Bwp0btE/mJ1ptFA02ndH6xfsSf8FXPjP+yjZW/gbV1HibwhEcJp877JrYE8+RLg4X/YYFc9NtfuT4a/4Lt/sg6rpyT67Y67ps5HzRG1WXB9mSQg/pX8amKcHcdDUOCZ+jZL4m5tl9FULqcVtzK9vnuf2mt/wXG/YjAwJNbP8A24H/AOKoX/guP+xGx2l9cHv9gP8A8XX8WfmSf3jS+bJ60vZns/8AEYsz/wCfcPuf+Z/aY3/BcL9iMEbX1s/9uB/+Lp3/AA/E/YiH3pNb/wDAA/8AxdfxYebN60vmyf3jT5B/8RizL/n1D7n/AJn9pp/4Li/sR/xSa2R/14H/AOLrM1j/AILf/sS32j3emxTa4r3MMkQY6ecDepXP3+2a/jD82UdDTvNl7mnGNmmhS8YMyat7KH3P/M/ro/Z8/wCCu37FHwX+Deg/Cu61DWr+XRoGia4TTWRZC0jPkKXJH3sV7Kf+C4f7EfUSa5/4AH/4uv4sfNk7GjzZfXNbYqtPEVp4iq7ym3Jvu27v8TOh4uZhSpxpQpQ5YpJaPZaLqf2l/wDD8f8AYkIyH1vj/pwP/wAVSr/wXG/YkY4364P+3A//ABVfxaebL6mjzpu5rDkNf+IxZl/z6h9z/wAz+0w/8Fxf2JASA+t/X7Af/iqQ/wDBcT9ib+GTWz/24H/4uv4s/Nl/vUvnS+po5A/4jFmX/PqH3P8AzP7TB/wXF/YkI5k1v/wAP/xVeLftC/8ABXn9jD4z/BnxB8LNPvtZsZdagWAXD6czKgEiuTgPk/dxX8jnmy/3j/n8aQyy+tb4WrPD1oYik7Sg1Jeqd1+KMq/i5mNanKlOlC0k09Hs9H1P7O9J/wCC3X7EWnaTaaWs2uP9mhji3f2eedihc/f74rUP/BcT9iTG4y63/wCAB/8Aiq/iwEso/ipfNk9TWMo3bbNI+MOZJW9lD7n/AJn9pbf8Fxf2JSeH1vn/AKcD/wDFUN/wXD/YmA4k1vn/AKcD/wDFV/Fp5sv94/5/GjzZf7xpcg/+IxZl/wA+ofc/8z+0g/8ABcb9iNTgSa4ff7Af/i6cP+C4f7EhGfM1sf8Abgf/AIqv4tfNk9aPNl7k0ciF/wARizP/AJ9w+5/5n9kvib/gu3+x9pmnSXGgWWu6lcgfJCLRYgx9CzyAD9a/En9tj/grV8Zv2p9MuPAnhqP/AIRPwrPlZrO3kLz3Sek0uB8vqigA9y1fkcXc9TTcetCgkeNnPibm2PoyocyhF78qtf57jpJGmcyP1NNooqz85k23dhRRRQI//9b8t6KKK9g/gcKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACjPOKKKACiiigAooooAKKKKACiiigD//Z" alt="">Al's Sudoku</a>
+    <nav aria-label="Pages">
+      <a href="sudoku.html">Overview</a>
+      <a class="on" href="sudoku_privacy_document.html">Privacy</a>
+      <a href="sudoku_support_document.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p>Al's Sudoku collects nothing about you. This page explains, in plain language, what the app stores, where it goes, and the choices you have.</p>
+    <div class="meta"><span>App: Al's Sudoku</span><span>Developer: Eric Hunsaker</span><span>Effective: December 19, 2026</span><span>Applies to version 1.0 and later</span></div>
+  </div>
+</div>
+
+<main class="doc">
+  <div class="wrap narrow">
+
+    <div class="callout green">
+      <strong>The short version.</strong> Al's Sudoku has no account, no ads, no analytics and no tracking. I do not collect, receive, store, sell or share any information about you or your use of the app. Your games, scores and settings stay on your device, and, if you choose, sync between your own devices through your own iCloud account, which I cannot see.
+    </div>
+
+    <div class="toc">
+      <b>On this page</b>
+      <ol>
+        <li><a href="#collect">Information I collect</a></li>
+        <li><a href="#device">What stays on your device</a></li>
+        <li><a href="#icloud">iCloud sync</a></li>
+        <li><a href="#photos">Photos and puzzle import</a></li>
+        <li><a href="#none">What the app does not use</a></li>
+        <li><a href="#label">App Store privacy summary</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#delete">Deleting your data</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </div>
+
+    <div class="card" id="collect">
+      <h2>1. Information I collect</h2>
+      <p><strong>None.</strong> The app does not send any information to me or to any server I operate, because I do not operate any. I have no way to see who uses the app, what you play, or how you play it. There is no sign-up, login, profile or advertising identifier.</p>
+    </div>
+
+    <div class="card" id="device">
+      <h2>2. What stays on your device</h2>
+      <p>To work, the app keeps the following in its own private storage on your iPhone, iPad or Mac. It never leaves your device except through iCloud, as described below, and only if you have iCloud turned on.</p>
+      <ul>
+        <li><strong>Your game in progress:</strong> the puzzle, your entries, notes, cell colors, the time so far, and your mistake and hint counts.</li>
+        <li><strong>Your statistics:</strong> games played and won, streaks, best times, flawless wins, hints given, achievements earned, and the Daily Challenge days you have won.</li>
+        <li><strong>Your scores:</strong> the leaderboard of your own wins, with score, time, date, mistakes and hints.</li>
+        <li><strong>Your settings:</strong> theme, Paper Mode, hint level, difficulty limit, highlight options, note style and similar choices.</li>
+        <li><strong>A list of puzzles you have played,</strong> kept as short codes so the same puzzle is not dealt twice.</li>
+      </ul>
+      <p>This information is about the game, not about you. It contains no name, email address, location, contacts, device identifier or anything else that identifies a person.</p>
+    </div>
+
+    <div class="card" id="icloud">
+      <h2>3. iCloud sync</h2>
+      <p>If you are signed in to iCloud on your device, Al's Sudoku uses Apple's iCloud key-value storage to keep the items in section 2 in step across your own iPhones, iPads and Macs, so a game you start on one can be continued on another.</p>
+      <ul>
+        <li>The data is stored in <strong>your</strong> iCloud account, under Apple's terms and Apple's privacy practices. It is not sent to me, and I cannot read it, view it or recover it.</li>
+        <li>I do not operate a database, a server or a developer account that holds your data.</li>
+        <li>iCloud sync follows your device settings. You can turn it off for Al's Sudoku in <strong>Settings &rsaquo; [your name] &rsaquo; iCloud &rsaquo; Apps Using iCloud</strong> on iPhone and iPad, or <strong>System Settings &rsaquo; [your name] &rsaquo; iCloud</strong> on a Mac. The app then works entirely on the device.</li>
+        <li>The sync arrow in the app sends and fetches this same data on request. Nothing else is involved.</li>
+      </ul>
+      <p>For how Apple handles iCloud data, see <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card" id="photos">
+      <h2>4. Photos and puzzle import</h2>
+      <p>The <em>Create a Puzzle</em> feature lets you import a puzzle from a photo. You choose the picture yourself with Apple's photo picker, so the app can see <strong>only the photo you pick</strong> and never your photo library as a whole.</p>
+      <ul>
+        <li>The picture is read on your device, using Apple's on-device text recognition, to find the digits.</li>
+        <li>The picture is not saved by the app, uploaded, or shared. Only the puzzle you confirm is kept, as part of your game.</li>
+      </ul>
+      <p>Al's Sudoku does not use the camera. On a Mac the app runs in Apple's App Sandbox, which limits what it can reach on your computer, and it asks for no access to your files, contacts, location or other apps.</p>
+    </div>
+
+    <div class="card" id="none">
+      <h2>5. What the app does not use</h2>
+      <ul>
+        <li>No accounts, sign-in, or user profiles</li>
+        <li>No advertising, and no advertising identifier</li>
+        <li>No analytics, crash-reporting or usage-measurement services</li>
+        <li>No third-party code, libraries or SDKs</li>
+        <li>No tracking, as Apple defines it, across other companies' apps or websites</li>
+        <li>No location, contacts, calendar, microphone, camera, health or motion data</li>
+        <li>No push notifications</li>
+        <li>No network connection of its own, apart from iCloud syncing performed by the operating system</li>
+        <li>No in-app purchases or payment information</li>
+      </ul>
+      <p>The app's privacy manifest declares one required-reason API, the system's settings storage (<code>UserDefaults</code>, reason <code>CA92.1</code>), which is used only to remember your own settings inside the app.</p>
+    </div>
+
+    <div class="card" id="label">
+      <h2>6. App Store privacy summary</h2>
+      <p>This matches the answers given to Apple in App Store Connect for the App Privacy section of the App Store listing.</p>
+      <table>
+        <tr><th>Question</th><th>Answer</th></tr>
+        <tr><td>Data collected from this app</td><td><strong>Data Not Collected</strong></td></tr>
+        <tr><td>Data used to track you</td><td>None</td></tr>
+        <tr><td>Contact info, health, financial info, location, sensitive info, contacts</td><td>Not collected</td></tr>
+        <tr><td>User content (photos, gameplay content)</td><td>Not collected by the developer. A photo you choose is read on your device and not kept. Game data stays on your device and in your own iCloud.</td></tr>
+        <tr><td>Browsing history, search history</td><td>Not collected</td></tr>
+        <tr><td>Identifiers (user ID, device ID)</td><td>Not collected</td></tr>
+        <tr><td>Purchases</td><td>Not collected</td></tr>
+        <tr><td>Usage data and diagnostics</td><td>Not collected</td></tr>
+      </table>
+    </div>
+
+    <div class="card" id="children">
+      <h2>7. Children</h2>
+      <p>Al's Sudoku is suitable for all ages and contains no objectionable content. Because the app collects no personal information from anyone, it does not collect personal information from children under 13 (in the United States, under COPPA) or under 16 (in the European Union and United Kingdom). It contains no advertising, no links out to websites, no social features and no way for children to share information with others.</p>
+    </div>
+
+    <div class="card" id="delete">
+      <h2>8. Deleting your data</h2>
+      <p>You are in control of everything the app stores:</p>
+      <ul>
+        <li><strong>On a device:</strong> deleting the Al's Sudoku app removes everything it stored on that device. On a Mac, quit the app and move Al's Sudoku to the Trash. Its private data folder, <code>~/Library/Containers/com.eah61.Sudoku</code>, can then be deleted as well. Inside the app, <em>Settings</em> can reset your statistics and your leaderboard, and return every setting to its default.</li>
+        <li><strong>In iCloud:</strong> open <strong>Settings &rsaquo; [your name] &rsaquo; iCloud &rsaquo; Manage Storage</strong> (on a Mac, <strong>System Settings &rsaquo; [your name] &rsaquo; iCloud &rsaquo; Manage</strong>), choose <strong>Al's Sudoku</strong>, and delete its data. Do this after deleting the app, or turn iCloud off for Al's Sudoku first, otherwise a device that still has the app can send its copy again.</li>
+      </ul>
+      <p>I hold no copy of your data, so there is nothing for me to delete on your behalf.</p>
+    </div>
+
+    <div class="card" id="rights">
+      <h2>9. Your rights</h2>
+      <p>Depending on where you live (for example under the GDPR in the European Economic Area and the UK, or the CCPA/CPRA in California), you may have the right to access, correct, delete, restrict or move personal information a company holds about you, and to object to its use or sale. I hold no personal information about you, I do not sell or share personal information, and I do not use it for profiling or automated decisions, so there is nothing to access or erase. If you believe I hold information about you, or have any privacy question, please <a href="#contact">contact me</a> and I will respond.</p>
+    </div>
+
+    <div class="card" id="security">
+      <h2>10. Security</h2>
+      <p>Your game data lives in the app's private, sandboxed storage on your device, protected by your device's own security, and in iCloud, protected by Apple. Because the app has no server and sends nothing to me, there is no developer-side database that could be breached.</p>
+    </div>
+
+    <div class="card" id="changes">
+      <h2>11. Changes to this policy</h2>
+      <p>If the app ever changes in a way that affects your privacy, for example by adding a feature that collects information, I will update this page and the effective date above before that version is released, and I will update the App Privacy answers in the App Store to match. The current version of this policy is always at the address you used to reach this page.</p>
+    </div>
+
+    <div class="card" id="contact">
+      <h2>12. Contact</h2>
+      <p>Questions about this policy or your privacy:</p>
+      <p><strong>Eric Hunsaker</strong><br>Email: <a href="mailto:corkers_stylus.7u@icloud.com">corkers_stylus.7u@icloud.com</a><br>Support page: <a href="sudoku_support_document.html">Al's Sudoku Support</a></p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:#fff">Al's Sudoku</strong> · © 2026 Eric Hunsaker
+      <small>Apple, the Apple logo, iPhone, iPad, Mac, macOS, iCloud and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</small>
+    </div>
+    <div><a href="sudoku.html">Overview</a> &nbsp;·&nbsp; <a href="sudoku_privacy_document.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="sudoku_support_document.html">Support</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
